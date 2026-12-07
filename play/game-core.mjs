@@ -1,4 +1,4 @@
-import {GAME_CONFIG as C,unlockedCombos,canSpawn} from './game-config.mjs?v=7-counter';
+import {GAME_CONFIG as C,unlockedCombos,canSpawn} from './game-config.mjs?v=9-mouse-follow';
 // Peanut Hunter: isolated, dependency-free simulation. All moving entities are pooled.
 export const FIRE_RATES = [2.5, 3.3, 4.3, 5.5];
 export const REVIVE_COSTS = [50,150,400,1000];

@@ -716,22 +716,31 @@ footer {
   scroll-padding-top:20px
 }
 .header {
-  height:68px;
-  padding:0 20px
+  height:auto;
+  min-height:68px;
+  padding:10px 20px 6px;
+  flex-wrap:wrap;
+  row-gap:2px;
+  column-gap:12px
 }
 .brand {
   font-size:13px;
-  gap:7px
+  gap:7px;
+  flex-shrink:0;
+  white-space:nowrap
 }
 .brand-cross,.desktop-link {
   display:none!important
 }
 .header nav {
-  gap:22px
+  gap:4px 14px;
+  flex-wrap:wrap
 }
 .header nav a {
   font-size:11px;
-  gap:6px
+  min-height:36px;
+  gap:3px;
+  white-space:nowrap
 }
 .brand img {
   width:25px;

@@ -1,7 +1,7 @@
 import {nextRunTip,shareChallenge} from './run-experience.mjs?v=1';
 import {GAME_CONFIG,cleanPreferences,cleanTutorial,unlockedCombos} from './game-config.mjs?v=9-mouse-follow';
 import {combatFeedback} from './combat-feedback.mjs?v=8-sound';
-import {createGame, stepGame, difficulty, FIRE_RATES, BOSS_NAMES, DEATH_LINES, REVIVE_COSTS, chooseEvolution, reviveGame, ENEMY_TYPES, WEAPONS, EQUIPMENT, cleanLoadout, purchaseUpgrade, applyLoadout, firingRate, weaponStats, frameSeconds,releaseCounter,supplyPurchase,settleIncome,hint} from './game-core.mjs?v=8-sound';
+import {createGame, stepGame, difficulty, FIRE_RATES, BOSS_NAMES, DEATH_LINES, REVIVE_COSTS, chooseEvolution, reviveGame, ENEMY_TYPES, WEAPONS, EQUIPMENT, cleanLoadout, purchaseUpgrade, applyLoadout, firingRate, weaponStats, frameSeconds,releaseCounter,supplyPurchase,settleIncome,hint} from './game-core.mjs?v=9-mouse-follow';
 import {weaponPreview,stopWeaponPreviews} from './armory-preview.mjs?v=8-sound';
 /* Independent Bird Nest: official images stay intact; personal progress stays local. */
 (() => {

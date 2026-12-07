@@ -28,7 +28,8 @@
   root.style.setProperty('--page-progress', String(Math.min(1, Math.max(0, y / total))));
   let phase = 0;
   sectionTops.forEach((top, i) => { if (top <= center) phase = i; });
-  document.querySelector('#section-position').textContent = `${String(phase + 1).padStart(2, '0')} / 05`;
+  const totalSections = Math.max(1, sectionTops.length);
+  document.querySelector('#section-position').textContent = `${String(phase + 1).padStart(2, '0')} / ${String(totalSections).padStart(2, '0')}`;
   let closest = 0, distance = Infinity;
   geometry.forEach((box, i) => {
    const delta = box.top + box.height / 2 - center;

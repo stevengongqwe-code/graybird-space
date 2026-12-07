@@ -1546,5 +1546,71 @@
     "zh": "直接玩花生猎人 →",
     "en": "Play Peanut Hunter →",
     "ja": "花生ハンターで遊ぶ →"
+  },
+  {
+    "key": "nav.gallery",
+    "zh": "场景图集",
+    "en": "Scene Gallery",
+    "ja": "シーンギャラリー"
+  },
+  {
+    "key": "nav.videos",
+    "zh": "观测短片",
+    "en": "Observation Videos",
+    "ja": "観測ビデオ"
+  },
+  {
+    "key": "welcome.5",
+    "zh": "拯救小灰鸟 · 剧情小游戏 →",
+    "en": "Save Graybird · Story Game →",
+    "ja": "Graybirdを救え · ストーリーゲーム →"
+  },
+  {
+    "key": "welcome.6",
+    "zh": "灰鸟归来 · 救援纪事 ↗",
+    "en": "Graybird Returns · Rescue Chronicle ↗",
+    "ja": "Graybird帰還 · 救出記録 ↗"
+  },
+  {
+    "key": "status.new.0",
+    "zh": "咕咕咕。灰鸟换了个新地址，继续观察地球。",
+    "en": "Coo. Graybird moved to a new address and keeps watching Earth.",
+    "ja": "ククク。Graybirdは新しい場所へ移って、地球観測を続けている。"
+  },
+  {
+    "key": "status.new.1",
+    "zh": "现在的官方 X 账号：",
+    "en": "Current official X account: ",
+    "ja": "現在の公式Xアカウント："
+  },
+  {
+    "key": "status.new.2",
+    "zh": "此前的 @GraybirdX 账号仍处于冻结申诉中。新账号不是原账号解封。",
+    "en": "The previous @GraybirdX account is still suspended under appeal. This new account is not the reinstated original.",
+    "ja": "以前の @GraybirdX アカウントは現在も凍結・異議申し立て中です。新アカウントは旧アカウントの解除ではありません。"
+  },
+  {
+    "key": "status.new.3",
+    "zh": "graybird.space 始终是 Graybird 的官方主页。",
+    "en": "graybird.space remains Graybird's official home.",
+    "ja": "graybird.space は引き続きGraybirdの公式ホームページです。"
+  },
+  {
+    "key": "status.new.4",
+    "zh": "地球还在。鸟也还在。嘎？",
+    "en": "Earth is still here. So is the bird. Kraa?",
+    "ja": "地球はまだある。鳥もまだいる。カー？"
+  },
+  {
+    "key": "hero.cn.full",
+    "zh": "一只来自地球之外的灰鸟。观察人类，记录一些奇怪的发现。偶尔皱眉，经常疑惑。嘎？",
+    "en": "A gray bird from beyond Earth. Watching humans, taking strange field notes. Often frowning, usually puzzled. Kraa?",
+    "ja": "地球の外から来た灰色の鳥。人間を観察し、奇妙な発見を記録している。ときどき眉をひそめ、いつも不思議がる。カー？"
+  },
+  {
+    "key": "community.status.new",
+    "zh": "话题先留下。Graybird 已在新的 X 账号继续观察；站内评论功能暂未开放。",
+    "en": "The questions stay here. Graybird continues observing on the new X account; on-site comments are not open yet.",
+    "ja": "問いはここに残しておく。Graybirdは新しいXアカウントで観測を継続中。サイト内コメント機能はまだ公開されていません。"
   }
 ]

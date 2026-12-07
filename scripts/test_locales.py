@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 ROOT=Path(__file__).resolve().parents[1]
-BASE='ce87eb1304e78867315c50ea3599c3edd5de4948'
+BASE='3dc19594c3451b179687dc7442ba86da27ea4c8f'
 class Page(HTMLParser):
  def __init__(self,text):
   super().__init__();self.tags=[];self.feed(text)
@@ -22,10 +22,9 @@ class Locales(unittest.TestCase):
     self.assertEqual((ROOT/name).read_bytes(),expected,name)
   before=subprocess.check_output(['git','show',BASE+':index.html'],cwd=ROOT).split(b'</head>',1)[1]
   after=(ROOT/'index.html').read_bytes().split(b'</head>',1)[1]
-  after=re.sub(rb'\n<!-- BEGIN first visit: additive guidance -->.*?<!-- END first visit -->\n',b'',after,flags=re.S)
   self.assertEqual(after,before)
  def test_translations_complete(self):
-  rows=json.loads((ROOT/'i18n/home-copy.json').read_text());self.assertEqual(len(rows),258)
+  rows=json.loads((ROOT/'i18n/home-copy.json').read_text());self.assertEqual(len(rows),269)
   self.assertEqual(len({r['key'] for r in rows}),len(rows))
   for row in rows:
    for locale in ('en','ja'):self.assertTrue(row[locale].strip(),row['key'])

@@ -89,3 +89,21 @@ The first game guide remembers acknowledgement in a separate `graybird.first-gam
 `engagement.js` queues at most 20 fixed events while the existing GoatCounter script loads. Analytics errors are isolated from game behavior. The private dashboard at https://graybird-space.goatcounter.com/ shows these event names; this does not create a public leaderboard.
 
 Run `python3 scripts/build_locales.py --skip-inventory` after homepage edits. It retains search metadata through `optimize_search.py`. Browser QA: `QA_BROWSER=/path/to/chromium node scripts/qa_welcome.cjs` with `CODEX_PRIMARY_RUNTIME_NODE_MODULES` pointing to the runtime dependencies and a local server at port 8000 (override with `QA_BASE`). Test screenshots are written outside the repository.
+
+## Directory & Automated Test Index
+
+- `/` · `/en/` · `/ja/`: Multilingual Earth observation homepage (`index.html`, `script.js`, `scroll.js`, `i18n/`)
+- `/nest/` · `/archive/` · `/about/` · `/gallery/` · `/videos/`: Bird Nest, observation archive, character intro, and media pages
+- `/play/` · `/save-graybird/` · `/rescue/` · `/universe/`: Interactive HTML5 mini-games and playable modules
+- `scripts/` · `tests/` · `universe/tests/`: Standard-library Python & Node.js verification suites:
+
+```bash
+node scripts/test_game.mjs
+node scripts/test_patrol_upgrade.mjs
+node scripts/test_combat_audio.mjs
+node scripts/test_locale_runtime.mjs
+node tests/rescue-engine.mjs
+node universe/tests/engine.test.mjs
+python3 -m http.server 8000 --bind 127.0.0.1 &
+python3 scripts/check_links.py --base-url http://127.0.0.1:8000
+```
